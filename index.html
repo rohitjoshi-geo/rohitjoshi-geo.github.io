@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Rohit Joshi — M.S. Geography researcher at the University of Nevada, Reno studying Sierra Nevada fens, paleoecology, peat accumulation, hydrology, fire history, and environmental change." />
-  <meta name="theme-color" content="#234c3c" />
+  <meta name="description" content="Rohit Joshi is an M.S. Geography researcher at the University of Nevada, Reno studying Sierra Nevada fens, paleoecology, environmental change, and fire history." />
+  <meta name="theme-color" content="#143f35" />
   <title>Rohit Joshi | Geography Researcher</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -14,11 +14,13 @@
   <header class="site-header" id="top">
     <div class="nav-wrap shell">
       <a class="brand" href="#top" aria-label="Rohit Joshi home">RJ</a>
-      <nav aria-label="Primary navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#research">Research</a>
+        <a href="#earlier-research">Earlier work</a>
         <a href="#experience">Experience</a>
-        <a href="#presentations">Presentations</a>
+        <a href="#conferences">Conferences</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -27,162 +29,180 @@
   <main id="main">
     <section class="hero shell">
       <div class="hero-copy">
-        <p class="eyebrow">Geography · Paleoecology · Peatlands</p>
+        <p class="eyebrow">Physical Geography · Paleoecology · Peatlands</p>
         <h1>Rohit Joshi</h1>
-        <p class="hero-role">M.S. Geography · University of Nevada, Reno</p>
-        <p class="hero-text">I study how Sierra Nevada fens developed through time and how peat accumulation, hydrology, fire history, and environmental change are recorded in their sediments.</p>
+        <p class="hero-role">Graduate researcher in Geography at the University of Nevada, Reno.</p>
+        <p class="hero-text">I study long-term environmental change through Sierra Nevada fens and the histories preserved in peat.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#research">Explore my research</a>
-          <a class="button secondary" href="assets/Rohit-Joshi-Resume.docx" download>Download resume</a>
+          <a class="button primary" href="#research">View my research</a>
+          <a class="button ghost" href="assets/Rohit-Joshi-Resume.docx" download>Download resume</a>
         </div>
-        <div class="quick-links" aria-label="Contact links">
+        <div class="quick-links">
           <a href="mailto:rohitjoshi.csus@gmail.com">rohitjoshi.csus@gmail.com</a>
-          <span aria-hidden="true">·</span>
+          <span aria-hidden="true">•</span>
           <a href="https://www.linkedin.com/in/rohit-joshi-20b6a1229/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
-      <div class="hero-photo-wrap">
-        <img class="hero-photo" src="assets/headshot.jpg" alt="Portrait of Rohit Joshi" />
+      <figure class="hero-portrait">
+        <img src="assets/headshot.jpg" alt="Portrait of Rohit Joshi" fetchpriority="high" />
+      </figure>
+    </section>
+
+    <section class="landscape-band" aria-label="Sierra Nevada fen landscape">
+      <img src="assets/fen-landscape.jpg" alt="A Sierra Nevada fen and lake beneath forested mountains and a blue sky" fetchpriority="high" />
+      <div class="landscape-overlay shell">
+        <span>Sierra Nevada, California</span>
       </div>
     </section>
 
     <section class="section about-section" id="about">
-      <div class="shell split-about">
-        <div>
+      <div class="shell about-grid">
+        <div class="section-heading">
           <p class="section-kicker">About</p>
-          <h2>Research grounded in landscapes, sediments, and time.</h2>
-          <p>I am a graduate researcher in the Department of Geography at the University of Nevada, Reno. My work focuses on peatlands and fens, paleoecology, carbon storage, peat accumulation, wetland hydrology, fire history, climate change, and environmental reconstruction.</p>
-          <p>My current graduate research combines field sampling and laboratory analyses with radiocarbon chronology and down-core datasets to understand long-term fen development across the Sierra Nevada.</p>
+          <h2>Reading environmental change through peatland landscapes.</h2>
         </div>
-        <figure class="photo-card portrait-card">
-          <img src="assets/portrait.jpg" alt="Rohit Joshi standing in a Sierra Nevada meadow" />
-          <figcaption>Field landscapes are at the center of my research questions.</figcaption>
-        </figure>
+        <div class="about-copy">
+          <p>I am an M.S. Geography student and Graduate Research Assistant at the University of Nevada, Reno. My research interests center on peatlands and fens, paleoecology, environmental change, and fire history.</p>
+          <p>I am especially interested in how wetland landscapes develop through time and what their sediments can reveal about past environmental conditions.</p>
+          <div class="profile-facts" aria-label="Academic profile">
+            <div><span>Current</span><strong>M.S. Geography · UNR</strong></div>
+            <div><span>Roles</span><strong>Graduate Research Assistant · Graduate Teaching Assistant</strong></div>
+            <div><span>Background</span><strong>B.A. Geography · Minor in Chemistry · Sacramento State</strong></div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section research-section" id="research">
       <div class="shell">
-        <p class="section-kicker">Current thesis</p>
-        <div class="research-heading-grid">
-          <h2>Long-Term Fen Developmental Histories and Peat Carbon Stocks Across the Sierra Nevada, California</h2>
-          <p>My thesis investigates long-term peat accumulation and fen development using multiple environmental proxies. The work integrates peat stratigraphy, loss-on-ignition, bulk density, elemental analysis, radiocarbon chronology, and charcoal microscopy to examine how these ecosystems changed through time.</p>
+        <div class="research-intro">
+          <div>
+            <p class="section-kicker">Current Research</p>
+            <h2>Long-Term Fen Developmental Histories and Peat Carbon Stocks Across the Sierra Nevada, California</h2>
+          </div>
+          <p class="research-summary">My graduate research explores how Sierra Nevada fens developed over thousands of years and what their peat records can tell us about long-term environmental and climatic change.</p>
         </div>
 
-        <div class="research-gallery" aria-label="Field research photographs">
-          <figure class="gallery-wide">
-            <img src="assets/field-wide.jpg" alt="Field team conducting peat coring in a Sierra Nevada fen" />
-            <figcaption>Field sampling in a Sierra Nevada fen.</figcaption>
+        <div class="research-story" aria-label="Current research photographs">
+          <figure class="story-wide">
+            <img src="assets/field-wide.jpg" alt="A field research team working in a Sierra Nevada fen" loading="lazy" />
+            <figcaption>Fieldwork in a Sierra Nevada fen.</figcaption>
           </figure>
-          <figure>
-            <img src="assets/field-close.jpg" alt="Rohit Joshi working with field coring equipment in a fen" />
-            <figcaption>Peat coring and field sampling.</figcaption>
+          <figure class="story-tall">
+            <img src="assets/field-close.jpg" alt="Rohit Joshi working with peat-coring equipment in a fen" loading="lazy" />
+            <figcaption>Peat coring in the field.</figcaption>
+          </figure>
+          <figure class="story-detail">
+            <img src="assets/peat-core.jpg" alt="A freshly recovered peat core beside a measuring ruler" loading="lazy" />
+            <figcaption>A peat archive recovered from the field.</figcaption>
+          </figure>
+          <figure class="story-detail">
+            <img src="assets/charcoal.jpg" alt="Microscope view of a dark charcoal fragment in a peat sample" loading="lazy" />
+            <figcaption>Macrocharcoal viewed under the microscope.</figcaption>
           </figure>
         </div>
 
-        <div class="interest-grid" aria-label="Research interests">
-          <div>Peatlands &amp; fens</div>
-          <div>Paleoecology</div>
-          <div>Peat accumulation</div>
-          <div>Carbon storage</div>
-          <div>Wetland hydrology</div>
-          <div>Fire history</div>
-          <div>Climate change</div>
-          <div>Environmental reconstruction</div>
+        <div class="research-themes" aria-label="Research interests">
+          <span>Peatlands &amp; fens</span>
+          <span>Paleoecology</span>
+          <span>Environmental change</span>
+          <span>Fire history</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section earlier-section" id="earlier-research">
+      <div class="shell">
+        <div class="compact-heading">
+          <p class="section-kicker">Earlier Research</p>
+          <h2>Questions about fire, ash, and environmental records.</h2>
+          <p>Before beginning my graduate research at UNR, I worked on paleo-fire questions at Sacramento State. These projects explored how fire-related signals may be preserved—or missed—in environmental records.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <a class="poster-thumb" href="assets/sure-poster.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open SURE research poster">
+              <img src="assets/sure-poster.jpg" alt="Poster titled Using Sediment pH to Infer Paleo Fires: Exploring the Impact of Ash" loading="lazy" />
+            </a>
+            <div class="project-copy">
+              <p class="project-label">SURE Research Project · Sacramento State</p>
+              <h3>Using Sediment pH to Infer Paleo Fires: Exploring the Impact of Ash</h3>
+              <p>Explored whether wildfire ash and resulting changes in peat pH could provide an additional signal of past fire where charcoal records may be incomplete.</p>
+              <a class="text-link" href="assets/sure-poster.jpg" target="_blank" rel="noopener noreferrer">View poster ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a class="poster-thumb" href="assets/geog190-poster.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open GEOG 190 research poster">
+              <img src="assets/geog190-poster.jpg" alt="Poster titled Assessing the Impact of Mixed and Individual Wildfire Ash on Peat pH" loading="lazy" />
+            </a>
+            <div class="project-copy">
+              <p class="project-label">GEOG 190 Senior Research Seminar · Sacramento State</p>
+              <h3>Assessing the Impact of Mixed and Individual Wildfire Ash on Peat pH</h3>
+              <p>Extended the ash–peat pH work by examining how individual and mixed plant ash sources influenced peat chemistry.</p>
+              <a class="text-link" href="assets/geog190-poster.jpg" target="_blank" rel="noopener noreferrer">View poster ↗</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section class="section experience-section" id="experience">
-      <div class="shell">
-        <p class="section-kicker">Experience</p>
-        <h2>Research and teaching</h2>
+      <div class="shell experience-grid">
+        <div class="experience-heading">
+          <p class="section-kicker">Experience</p>
+          <h2>Research &amp; teaching</h2>
+          <p>My experience spans graduate research and teaching at UNR and earlier paleoecology research at Sacramento State.</p>
+        </div>
         <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">2025–Present</div>
-            <div>
-              <h3>Graduate Research Assistant</h3>
-              <p class="institution">Department of Geography · University of Nevada, Reno</p>
-              <p>Researching Sierra Nevada fens using peat-core stratigraphy, loss-on-ignition, bulk density, elemental analysis, radiocarbon chronology, charcoal microscopy, and down-core data visualization.</p>
-            </div>
+          <article>
+            <span>2025–Present</span>
+            <div><h3>Graduate Research Assistant</h3><p>Department of Geography · University of Nevada, Reno</p></div>
           </article>
-          <article class="timeline-item">
-            <div class="timeline-date">Fall 2026</div>
-            <div>
-              <h3>Graduate Teaching Assistant</h3>
-              <p class="institution">Department of Geography · University of Nevada, Reno</p>
-              <p>Leading undergraduate Physical Geography laboratory sections, guiding students through weather analysis, urban heat, data visualization, and interpretation of physical-geography datasets, and grading laboratory reports and assignments.</p>
-            </div>
+          <article>
+            <span>Fall 2026</span>
+            <div><h3>Graduate Teaching Assistant</h3><p>Department of Geography · University of Nevada, Reno</p></div>
           </article>
-          <article class="timeline-item">
-            <div class="timeline-date">2024–2025</div>
-            <div>
-              <h3>Research Scholar · SEE / IRA Program</h3>
-              <p class="institution">California State University, Sacramento</p>
-              <p>Led independent paleoecology research examining biases in charcoal production across Sierra Nevada plant taxa, components, and fire severities.</p>
-            </div>
+          <article>
+            <span>2024–2025</span>
+            <div><h3>Research Scholar · SEE / IRA Program</h3><p>California State University, Sacramento</p></div>
           </article>
-          <article class="timeline-item">
-            <div class="timeline-date">Summer 2024</div>
-            <div>
-              <h3>Undergraduate Research Assistant</h3>
-              <p class="institution">California State University, Sacramento</p>
-              <p>Designed and conducted research on ash-derived pH changes as a supplementary proxy for paleo-fire reconstruction.</p>
-            </div>
+          <article>
+            <span>Summer 2024</span>
+            <div><h3>Undergraduate Research Assistant</h3><p>California State University, Sacramento</p></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section presentations-section" id="presentations">
+    <section class="section conference-section" id="conferences">
       <div class="shell">
-        <p class="section-kicker">Presentations</p>
-        <div class="research-heading-grid">
-          <h2>Sharing research in classrooms and at conferences.</h2>
-          <p>I present research through talks and posters to communicate field methods, environmental records, and patterns of long-term peat accumulation across Sierra Nevada fens.</p>
+        <div class="compact-heading conference-heading">
+          <p class="section-kicker">Conferences &amp; Symposia</p>
+          <h2>Research in conversation.</h2>
         </div>
-
-        <div class="presentation-grid">
-          <figure class="presentation-card featured">
-            <img src="assets/presentation-title.jpg" alt="Rohit Joshi presenting a talk on long-term peat accumulation across Sierra Nevada fens" />
-            <figcaption>Research presentation on long-term peat accumulation and paleoenvironmental change.</figcaption>
+        <div class="conference-grid">
+          <figure>
+            <img src="assets/symposium.jpg" alt="Rohit Joshi presenting research at the Meadow Science Symposium" loading="lazy" />
+            <figcaption>Meadow Science Symposium · UNR Tahoe Campus · 2026</figcaption>
           </figure>
-          <figure class="presentation-card">
-            <img src="assets/presentation-chart.jpg" alt="Rohit Joshi explaining a graph comparing median calibrated ages and peat depths" />
-            <figcaption>Explaining age and peat-depth patterns across study sites.</figcaption>
+          <figure>
+            <img src="assets/aag-poster.jpg" alt="Rohit Joshi beside his research poster at the AAG Annual Meeting" loading="lazy" />
+            <figcaption>AAG Annual Meeting · San Francisco · 2026</figcaption>
           </figure>
-          <figure class="presentation-card">
-            <img src="assets/poster.jpg" alt="Rohit Joshi standing beside his AAG 2026 research poster" />
-            <figcaption>AAG 2026 poster presentation in San Francisco.</figcaption>
-          </figure>
-        </div>
-
-        <div class="selected-list">
-          <h3>Selected presentations</h3>
-          <p><strong>2026</strong> · Towards Quantifying Patterns of Long-Term Peat Accumulation across Fens of the Sierra Nevada, California · Association of American Geographers, San Francisco.</p>
-          <p><strong>2024</strong> · Using sediment pH to infer paleo fires: Exploring ash impact · PACLIM Climate Workshop, Pacific Grove.</p>
-          <p><strong>2024</strong> · Using sediment pH to infer paleo fires: Exploring ash impact · Association of Pacific Coast Geographers, Arcata.</p>
         </div>
       </div>
     </section>
 
-    <section class="section credentials-section">
-      <div class="shell credential-grid">
+    <section class="section education-section" aria-labelledby="education-title">
+      <div class="shell education-grid">
         <div>
           <p class="section-kicker">Education</p>
-          <h2>Academic background</h2>
+          <h2 id="education-title">Academic background</h2>
         </div>
-        <div class="credential-list">
-          <div>
-            <span class="credential-year">2025–Present</span>
-            <h3>M.S. Geography · Physical Geography</h3>
-            <p>University of Nevada, Reno</p>
-          </div>
-          <div>
-            <span class="credential-year">2021–2025</span>
-            <h3>B.A. Geography · Physical Geography</h3>
-            <p>Minor in Chemistry · California State University, Sacramento</p>
-          </div>
+        <div class="degree-list">
+          <article><span>2025–Present</span><h3>M.S. Geography · Physical Geography</h3><p>University of Nevada, Reno</p></article>
+          <article><span>2021–2025</span><h3>B.A. Geography · Physical Geography</h3><p>Minor in Chemistry · California State University, Sacramento</p></article>
         </div>
       </div>
     </section>
@@ -192,12 +212,12 @@
         <div>
           <p class="section-kicker">Connect</p>
           <h2>Let’s stay in touch.</h2>
-          <p>If you would like to talk about peatlands, paleoecology, Sierra Nevada environmental change, or research collaboration, feel free to reach out.</p>
+          <p>If you would like to talk about peatlands, paleoecology, Sierra Nevada research, or future collaborations, I would be glad to connect.</p>
         </div>
         <div class="contact-actions">
-          <a class="button primary" href="mailto:rohitjoshi.csus@gmail.com">Email me</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/rohit-joshi-20b6a1229/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="text-link" href="assets/Rohit-Joshi-Resume.docx" download>Download resume →</a>
+          <a class="button light" href="mailto:rohitjoshi.csus@gmail.com">Email me</a>
+          <a class="button outline-light" href="https://www.linkedin.com/in/rohit-joshi-20b6a1229/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="resume-link" href="assets/Rohit-Joshi-Resume.docx" download>Download resume →</a>
         </div>
       </div>
     </section>
