@@ -266,3 +266,16 @@ footer { padding: 30px 0 40px; color: var(--muted); font-size: .9rem; background
   *, *::before, *::after { transition: none !important; }
   .reveal { opacity:1; transform:none; }
 }
+
+/* Temporary AGU 2026 invitation */
+.agu-section { margin-block: 0 48px; }
+.agu-card { display:grid; grid-template-columns: minmax(0,1.65fr) minmax(0,1fr); gap:clamp(24px,4vw,52px); align-items:center; padding:clamp(24px,4vw,44px); border:1px solid rgba(134,185,159,.26); border-radius:var(--radius); background:linear-gradient(135deg,#14251f,#101a17); }
+.agu-card .section-kicker { margin-bottom:8px; }
+.agu-card h2 { font-size:clamp(1.65rem,3vw,2.35rem); letter-spacing:-.035em; line-height:1.15; margin:0 0 12px; }
+.agu-card h3 { font-size:1.08rem; line-height:1.4; margin:12px 0; color:var(--green-bright); }
+.agu-card p:not(.section-kicker) { color:var(--ink-soft); margin:0 0 8px; font-size:.95rem; }
+.agu-copy p:last-child { margin-bottom:0; }
+.agu-details { border-left:1px solid var(--line-strong); padding-left:clamp(20px,3vw,36px); }
+.agu-details .agu-date { font-weight:800; }
+.agu-details .button { margin-top:12px; gap:8px; }
+@media(max-width:700px) { .agu-card { grid-template-columns:1fr; } .agu-details { border-left:0; border-top:1px solid var(--line-strong); padding:20px 0 0; } .agu-section { margin-bottom:28px; } }
